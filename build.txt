@@ -1,2 +1,2 @@
-build: v0.2.0-pre.2-91-g00b050e
-built: 2026-12-19 22:34 UTC
+build: v0.2.0-pre.2-92-ge92e9dc
+built: 2026-12-19 22:44 UTC
